@@ -3,7 +3,7 @@ Welcome to the Install-NiniteUpdates wiki!
 Powershell Install-NiniteUpdates.ps1 script takes care of your installation/updating process in Active Directory Environment.
 
 ## Main script's futures:
-* Works in and outside internal network
+* Works inside and outside internal network (it decides whether to use caches or not if provided)
 * Supports multiple cache locations - selects the fastest one
 * extended script's and ninite's logs in separated files (with custom rotation)
 * Updating local copy of ninitepro.exe file
@@ -22,7 +22,7 @@ Powershell Install-NiniteUpdates.ps1 script takes care of your installation/upda
 
 c:\Tools\Ninite\Log\scriptLogs.txt output :
 
-_================== Start ==================<br />_
+<sub><sup>_================== Start ==================<br />_
 _Received variables:<br />_
  _NiniteSourcePath: \\\dcsrv01.contoso.com\netlogon\Ninite\NinitePro.exe<br />_
  _Apps            : Skype<br />_
@@ -42,16 +42,16 @@ _Executed command : c:\Tools\Ninite\App\NinitePro.exe /disableshortcuts /disable
 _/updateonly /select Skype /cachepath \\\fssrv01.contoso.com\Ninite\NiniteDownloads\files<br />_
 _Ninite log file  : I160146_20161223163702_update.txt<br />_
 _Ninite status    : OK<br />_
-_=========== END [Elapsed time: 0h. 0m. 25s.] ===========<br />_
+_=========== END [Elapsed time: 0h. 0m. 25s.] ===========</sub></sup><br />_
  <br />
 
 c:\Tools\Ninite\Log\I160146_20161223163702_update.txt output:
 
-_OK_<br />
+<sub><sup>_OK_</sub></sup><br />
 
 ### Example #2:<br />
 [under Powershell ISE]:<br />
-> C:\WINDOWS\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -file "C:\tools\ninite\Install-NiniteUpdates.ps1" -apps "`"Flash (IE)`""<br />
+> C:\WINDOWS\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -file "C:\tools\ninite\Install-NiniteUpdates.ps1" -apps "\`"Flash (IE)\`""<br />
 
 [at Scheduler]:
 
@@ -59,7 +59,7 @@ _OK_<br />
 
 c:\Tools\Ninite\Log\scriptLogs.txt output :
 
-[23.12.2016 17:00:55]: ================== Start ==================<br />
+<sub><sup>[23.12.2016 17:00:55]: ================== Start ==================<br />
 [23.12.2016 17:00:55]: Received variables:<br />
 [23.12.2016 17:00:55]:  NiniteSourcePath: \\\dcsrv01.contoso.com\netlogon\Ninite\NinitePro.exe<br />
 [23.12.2016 17:00:55]:  Apps            : Flash (IE)<br />
@@ -71,4 +71,4 @@ c:\Tools\Ninite\Log\scriptLogs.txt output :
 [23.12.2016 17:01:01]: Ninite log file  : I160146_20161223170101_install.txt<br />
 [23.12.2016 17:01:01]: Ninite status    : Failed - Could not find specified application: (IE) - 12442<br />
 [23.12.2016 17:01:01]: =========== END [Elapsed time: 0h. 0m. 6s.] ===========<br />
-[23.12.2016 17:01:01]:  <br />
+[23.12.2016 17:01:01]:  </sub></sup><br />
