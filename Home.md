@@ -9,6 +9,12 @@ Powershell Install-NiniteUpdates.ps1 script takes care of your installation/upda
 * Updating local copy of ninitepro.exe file
 * With the help of Scheduler you can plan multiple tasks updating your company software
 
+## Hint for GPO with scheduler:
+### GPO Settings:
+* Security Filtering: _Authenticated Users_
+
+
+## Examples of manual use
 ### Example #1:
 
 `C:\WINDOWS\system32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -file "C:\tools\ninite\Install-NiniteUpdates.ps1" -apps "Skype" -NiniteSourcePath "\\dcsrv01.contoso.com\netlogon\Ninite\NinitePro.exe" -CachePaths "\\fssrv01.contoso.com\Ninite\NiniteDownloads\files \\fssrv02.contoso.com\Ninite\NiniteDownloads\files" -updateonly -LogsAge "180"`
