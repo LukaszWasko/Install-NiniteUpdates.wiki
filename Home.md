@@ -20,8 +20,7 @@ _Received variables:<br />_
  _NiniteSourcePath: \\\dcsrv01.contoso.com\netlogon\Ninite\NinitePro.exe<br />_
  _Apps            : Skype<br />_
  _LogsAge         : 180<br />_
- _CachePaths      : \\\fssrv01.contoso.com\Ninite\NiniteDownloads\files _
-_\\fssrv02.contoso.com\Ninite\NiniteDownloads\files<br />_
+ _CachePaths      : \\\fssrv01.contoso.com\Ninite\NiniteDownloads\files \\\fssrv02.contoso.com\Ninite\NiniteDownloads\files<br />_
  _UpdateOnly      : true<br />_
  _RootDir         : c:\Tools\Ninite<br />_
 _Local ninitepro.exe file: exists and does not require an update.<br />_
