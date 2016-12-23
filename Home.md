@@ -12,7 +12,8 @@ Powershell Install-NiniteUpdates.ps1 script takes care of your installation/upda
 ## Hint for GPO with scheduler:
 ### GPO Settings:
 * Security Filtering: _Authenticated Users_
-
+* GPO Content with scheduler's two tasks creating (before and after user's logon):
+![](https://github.com/LukaszWasko/LukaszWasko.github.io/blob/master/ninite-gpo-screenshots.png)
 
 ## Examples of manual use
 ### Example #1:
