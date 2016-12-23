@@ -8,6 +8,7 @@ Powershell [Install-NiniteUpdates.ps1](https://github.com/LukaszWasko/Install-Ni
 * extended script's and ninite's logs in separated files (with custom rotation)
 * Updating local copy of ninitepro.exe file
 * With the help of Scheduler you can plan multiple tasks updating your company software
+* Tested on Windows 7 (Powershell 2.0 minimum) and Windows 10.
 
 ## Hint for GPO with scheduler:
 ### GPO Settings:
