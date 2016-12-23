@@ -1,6 +1,6 @@
 Welcome to the Install-NiniteUpdates wiki!
 
-Powershell Install-NiniteUpdates.ps1 script takes care of your installation/updating process in Active Directory Environment.
+Powershell [Install-NiniteUpdates.ps1](https://github.com/LukaszWasko/Install-NiniteUpdates/blob/master/Install-NiniteUpdates.ps1) script takes care of your installation/updating process in Active Directory Environment.
 
 ## Main script's futures:
 * Works inside and outside internal network (it decides whether to use caches or not if provided)
