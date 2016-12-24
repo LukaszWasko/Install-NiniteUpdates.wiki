@@ -39,8 +39,7 @@ _Testing connection: fssrv02.contoso.com ..<br />_
 _The fastest cache path: fssrv01.contoso.com<br />_
 _Launching logs retention..<br />_
 _Deleted 0 log files from c:\Tools\Ninite\Log folder<br />_
-_Executed command : c:\Tools\Ninite\App\NinitePro.exe /disableshortcuts /disableautoupdate /allusers /silent . _
-_/updateonly /select Skype /cachepath \\\fssrv01.contoso.com\Ninite\NiniteDownloads\files<br />_
+_Executed command : c:\Tools\Ninite\App\NinitePro.exe /disableshortcuts /disableautoupdate /allusers /silent . /updateonly /select Skype /cachepath \\\fssrv01.contoso.com\Ninite\NiniteDownloads\files<br />_
 _Ninite log file  : I160146_20161223163702_update.txt<br />_
 _Ninite status    : OK<br />_
 _=========== END [Elapsed time: 0h. 0m. 25s.] ===========</sub></sup><br />_
